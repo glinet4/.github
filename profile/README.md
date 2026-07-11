@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glinet4/branding/main/assets/dark_logo.png">
+    <img alt="glinet4" src="https://raw.githubusercontent.com/glinet4/branding/main/assets/logo.png" width="320">
+  </picture>
+</p>
+
 # glinet4
 
 Local control of [GL.iNet](https://www.gl-inet.com/) routers (firmware 4.x) for Python and Home Assistant — a community project.

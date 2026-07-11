@@ -12,6 +12,7 @@ GL.iNet routers run OpenWRT and expose a local JSON-RPC API. `glinet4` wraps tha
 | **[glinet4-ha](https://github.com/glinet4/glinet4-ha)** | Home Assistant integration (sensors, switches, device tracker, VPN, repairs). |
 | **[glinet4-profiler](https://github.com/glinet4/glinet4-profiler)** | Local tool that captures and sanitises your router's API surface to share. `uvx glinet4-profiler` |
 | **[glinet4-registry](https://github.com/glinet4/glinet4-registry)** | Community registry of per-model / per-firmware API capability profiles. |
+| **[branding](https://github.com/glinet4/branding)** | Logo, icon, and Home Assistant brands assets. |
 
 ## About
 

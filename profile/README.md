@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived (2026-11-30).** The glinet4 project is no longer maintained, and this repository is read-only. For Home Assistant, use [HarvsG/ha-glinet4-integration](https://github.com/HarvsG/ha-glinet4-integration); for a Python client, use [gli4py](https://github.com/HarvsG/gli4py).
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glinet4/branding/main/assets/dark_logo.png">
